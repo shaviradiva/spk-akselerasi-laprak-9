@@ -59,9 +59,7 @@ include __DIR__ . '/koneksi.php';
       --transition: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
     }
 
-    /* ================================================================
-       RESET & BASE
-    ================================================================ */
+    /* ==== RESET & BASE ==== */
     * {
       margin: 0;
       padding: 0;
@@ -76,9 +74,7 @@ include __DIR__ . '/koneksi.php';
       display: flex;
     }
 
-    /* ================================================================
-       SIDEBAR
-    ================================================================ */
+    /* ==== SIDEBAR ==== */
     .sidebar {
       width: 260px;
       min-height: 100vh;
@@ -170,9 +166,7 @@ include __DIR__ . '/koneksi.php';
       flex-shrink: 0;
     }
 
-    /* ================================================================
-       KONTEN UTAMA
-    ================================================================ */
+    /* ==== KONTEN UTAMA ==== */
     .main-content {
       margin-left: 260px;
       flex: 1;
@@ -215,9 +209,7 @@ include __DIR__ . '/koneksi.php';
       display: block;
     }
 
-    /* ================================================================
-       TOMBOL (BUTTON)
-    ================================================================ */
+    /* ==== TOMBOL (BUTTON) ==== */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -277,9 +269,7 @@ include __DIR__ . '/koneksi.php';
       font-size: 12px;
     }
 
-    /* ================================================================
-       KARTU STATISTIK (Dashboard)
-    ================================================================ */
+    /* ==== KARTU STATISTIK (Dashboard) ==== */
     .stat-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -347,9 +337,7 @@ include __DIR__ . '/koneksi.php';
       margin-top: 4px;
     }
 
-    /* ================================================================
-       KARTU UMUM (Card)
-    ================================================================ */
+    /* ==== KARTU UMUM (Card) ==== */
     .card {
       background: var(--white);
       border-radius: var(--radius-lg);
@@ -386,14 +374,11 @@ include __DIR__ . '/koneksi.php';
       padding: 24px;
     }
 
-    /* Versi tanpa padding — untuk tabel yang butuh full-width */
     .card-body.no-pad {
       padding: 0;
     }
 
-    /* ================================================================
-       TABEL
-    ================================================================ */
+    /* ==== TABEL ==== */
     .table-wrap {
       overflow-x: auto;
     }
@@ -437,9 +422,7 @@ include __DIR__ . '/koneksi.php';
       border-bottom: none;
     }
 
-    /* ================================================================
-       BADGE STATUS & MEDALI RANKING
-    ================================================================ */
+    /* ==== BADGE STATUS & MEDALI RANKING ==== */
     .badge {
       display: inline-flex;
       align-items: center;
@@ -470,9 +453,7 @@ include __DIR__ . '/koneksi.php';
     .medal-3 { background: linear-gradient(135deg, #FFEDD5, #FED7AA); color: #9A3412; } /* Perunggu */
     .medal-n { background: var(--blue-50); color: var(--blue-600); }                    /* Lainnya */
 
-    /* ================================================================
-       HERO BANNER (Banner utama di Dashboard)
-    ================================================================ */
+    /* ==== HERO BANNER (Banner utama di Dashboard) ==== */
     .hero-banner {
       background: linear-gradient(135deg, var(--navy-900), var(--navy-700) 50%, var(--blue-700));
       border-radius: var(--radius-xl);
@@ -508,9 +489,7 @@ include __DIR__ . '/koneksi.php';
       line-height: 1.6;
     }
 
-    /* ================================================================
-       FORM INPUT
-    ================================================================ */
+    /* ==== FORM INPUT ==== */
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -570,13 +549,11 @@ include __DIR__ . '/koneksi.php';
       border-top: 1px solid var(--gray-1);
     }
 
-    /* ================================================================
-       MODAL (Dialog/Popup)
-    ================================================================ */
+    /* ==== MODAL (Dialog/Popup) ==== */
     .modal-overlay {
       display: none;
       position: fixed;
-      inset: 0; /* shorthand untuk top:0; right:0; bottom:0; left:0 */
+      inset: 0;
       background: rgba(13, 27, 42, 0.55);
       backdrop-filter: blur(3px);
       z-index: 999;
@@ -585,7 +562,6 @@ include __DIR__ . '/koneksi.php';
       padding: 20px;
     }
 
-    /* Kelas .open ditambahkan via JavaScript untuk menampilkan modal */
     .modal-overlay.open {
       display: flex;
     }
@@ -649,9 +625,7 @@ include __DIR__ . '/koneksi.php';
       justify-content: flex-end;
     }
 
-    /* ================================================================
-       PENGATURAN BOBOT KRITERIA
-    ================================================================ */
+    /* ==== PENGATURAN BOBOT KRITERIA ==== */
     .bobot-row {
       display: flex;
       align-items: center;
@@ -727,9 +701,7 @@ include __DIR__ . '/koneksi.php';
     .total-valid   { color: var(--green-500); }
     .total-invalid { color: var(--red-500); }
 
-    /* ================================================================
-       BAR VISUAL NILAI Vi (untuk tabel ranking)
-    ================================================================ */
+    /* ==== BAR VISUAL NILAI Vi (untuk tabel ranking) ==== */
     .vi-bar-wrap {
       display: flex;
       align-items: center;
@@ -759,9 +731,7 @@ include __DIR__ . '/koneksi.php';
       text-align: right;
     }
 
-    /* ================================================================
-       LOADING OVERLAY & NOTIFIKASI TOAST
-    ================================================================ */
+    /* ==== LOADING OVERLAY & NOTIFIKASI TOAST ==== */
     .loading-overlay {
       display: none;
       position: fixed;
@@ -779,7 +749,6 @@ include __DIR__ . '/koneksi.php';
       display: flex;
     }
 
-    /* Spinner berputar */
     .spinner {
       width: 48px;
       height: 48px;
@@ -799,7 +768,6 @@ include __DIR__ . '/koneksi.php';
       font-weight: 600;
     }
 
-    /* Toast — notifikasi kecil di pojok bawah kanan */
     .toast {
       position: fixed;
       bottom: 24px;
@@ -826,9 +794,7 @@ include __DIR__ . '/koneksi.php';
     .toast.error   { border-left: 4px solid var(--red-500); }
     .toast.info    { border-left: 4px solid var(--blue-400); }
 
-    /* ================================================================
-       NILAI NORMALISASI (tampilan di tabel SAW)
-    ================================================================ */
+    /* ==== NILAI NORMALISASI (tampilan di tabel SAW) ==== */
     .norm-value {
       font-size: 12px;
       font-weight: 600;
@@ -839,15 +805,12 @@ include __DIR__ . '/koneksi.php';
       display: inline-block;
     }
 
-    /* Nilai maksimum ditandai hijau */
     .norm-value.max-val {
       background: var(--green-100);
       color: #16A34A;
     }
 
-    /* ================================================================
-       KOTAK PENCARIAN (Search)
-    ================================================================ */
+    /* ==== KOTAK PENCARIAN (Search) ==== */
     .search-wrap {
       position: relative;
       max-width: 260px;
@@ -879,9 +842,7 @@ include __DIR__ . '/koneksi.php';
       box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.1);
     }
 
-    /* ================================================================
-       EMPTY STATE (saat data kosong)
-    ================================================================ */
+    /* ==== EMPTY STATE (saat data kosong) ==== */
     .empty-state {
       text-align: center;
       padding: 52px 24px;
@@ -906,9 +867,7 @@ include __DIR__ . '/koneksi.php';
       color: var(--gray-4);
     }
 
-    /* ================================================================
-       LANGKAH-LANGKAH SAW (Step Indicator)
-    ================================================================ */
+    /* ==== LANGKAH-LANGKAH SAW (Step Indicator) ==== */
     .saw-steps {
       display: flex;
       align-items: center;
@@ -976,9 +935,7 @@ include __DIR__ . '/koneksi.php';
       color: var(--blue-600);
     }
 
-    /* ================================================================
-       LAYOUT DUA KOLOM
-    ================================================================ */
+    /* ==== LAYOUT DUA KOLOM ==== */
     .two-cols {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -986,9 +943,7 @@ include __DIR__ . '/koneksi.php';
       margin-bottom: 24px;
     }
 
-    /* ================================================================
-       PODIUM TOP 3 SISWA
-    ================================================================ */
+    /* ==== PODIUM TOP 3 SISWA ==== */
     .podium-wrap {
       display: flex;
       align-items: flex-end;
@@ -1037,9 +992,7 @@ include __DIR__ . '/koneksi.php';
     .podium-bar.silver { background: linear-gradient(180deg, #CBD5E1, #94A3B8); height: 56px; }
     .podium-bar.bronze { background: linear-gradient(180deg, #FED7AA, #F97316); height: 44px; }
 
-    /* ================================================================
-       RESPONSIVE (Layar Kecil)
-    ================================================================ */
+    /* ==== RESPONSIVE (Layar Kecil) ==== */
     @media (max-width: 1200px) {
       .stat-grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -1056,9 +1009,7 @@ include __DIR__ . '/koneksi.php';
 </head>
 <body>
 
-<!-- ================================================================
-     SIDEBAR — Navigasi kiri
-================================================================ -->
+<!-- ==== SIDEBAR — Navigasi kiri ==== -->
 <aside class="sidebar">
   <div class="sidebar-brand">
     <h1>
@@ -1075,10 +1026,6 @@ include __DIR__ . '/koneksi.php';
       <div class="nav-section-label">Menu Utama</div>
 
       <?php
-      /*
-       * Daftar item navigasi:
-       * [id_halaman, path_ikon_SVG, label_menu]
-       */
       $menuUtama = [
         [
           'id'    => 'dashboard',
@@ -1134,15 +1081,20 @@ include __DIR__ . '/koneksi.php';
         Evaluasi SPK
       </div>
 
+      <div class="nav-item" onclick="showPage('hybrid', this)">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+        </svg>
+        Hybrid SAW + ML
+      </div>
+
     </div>
 
   </nav>
 </aside>
 
 
-<!-- ================================================================
-     KONTEN UTAMA
-================================================================ -->
+<!-- ==== KONTEN UTAMA ===== -->
 <div class="main-content">
 
   <!-- Top Bar -->
@@ -1161,9 +1113,7 @@ include __DIR__ . '/koneksi.php';
 
   <div class="page-content">
 
-    <!-- ============================================================
-         HALAMAN: DASHBOARD
-    ============================================================ -->
+    <!-- ==== HALAMAN: DASHBOARD ==== -->
     <div class="page active" id="page-dashboard">
 
       <!-- Banner Sambutan -->
@@ -1263,12 +1213,10 @@ include __DIR__ . '/koneksi.php';
         </div>
 
       </div>
-    </div><!-- end page-dashboard -->
+    </div>
 
 
-    <!-- ============================================================
-         HALAMAN: DATA SISWA
-    ============================================================ -->
+    <!-- ==== HALAMAN: DATA SISWA ==== -->
     <div class="page" id="page-data-siswa">
       <div class="card">
         <div class="card-header">
@@ -1328,9 +1276,7 @@ include __DIR__ . '/koneksi.php';
     </div><!-- end page-data-siswa -->
 
 
-    <!-- ============================================================
-         HALAMAN: KRITERIA & BOBOT
-    ============================================================ -->
+    <!-- ==== HALAMAN: KRITERIA & BOBOT ==== -->
     <div class="page" id="page-kriteria">
       <div style="display:grid; grid-template-columns:1fr 420px; gap:20px; align-items:start;">
 
@@ -1377,12 +1323,10 @@ include __DIR__ . '/koneksi.php';
         </div>
 
       </div>
-    </div><!-- end page-kriteria -->
+    </div>
 
 
-    <!-- ============================================================
-         HALAMAN: PROSES SAW
-    ============================================================ -->
+    <!-- ==== HALAMAN: PROSES SAW ==== -->
     <div class="page" id="page-perhitungan">
 
       <!-- Panel Tombol dan Step Indicator -->
@@ -1468,12 +1412,10 @@ include __DIR__ . '/koneksi.php';
       </div>
       <?php endforeach; ?>
 
-    </div><!-- end page-perhitungan -->
+    </div>
 
 
-    <!-- ============================================================
-         HALAMAN: HASIL RANKING
-    ============================================================ -->
+    <!-- ==== HALAMAN: HASIL RANKING ==== -->
     <div class="page" id="page-hasil">
       <div class="card">
         <div class="card-header">
@@ -1538,13 +1480,11 @@ include __DIR__ . '/koneksi.php';
           </div>
         </div>
       </div>
-    </div><!-- end page-hasil -->
+    </div>
 
-  </div><!-- end page-content -->
+  </div>
 
-  <!-- ============================================================
-     HALAMAN: EVALUASI SPK
-============================================================ -->
+  <!-- ==== HALAMAN: EVALUASI SPK ==== -->
 <div class="page" id="page-evaluasi">
   <div class="card" style="margin-bottom:20px;">
     <div class="card-header">
@@ -1622,21 +1562,116 @@ include __DIR__ . '/koneksi.php';
           </table>
         </div>
 
-        <!-- Kesimpulan -->
         <div id="eval-kesimpulan" style="margin-top:20px; padding:16px; border-radius:10px; background:var(--blue-50); border-left:4px solid var(--blue-500);">
         </div>
       </div>
 
     </div>
   </div>
-</div><!-- end page-evaluasi -->
+</div>
 
-</div><!-- end main-content -->
+<!-- ==== HALAMAN: HYBRID SAW + ML ==== -->
+<div class="page" id="page-hybrid">
+  <div class="card" style="margin-bottom:20px;">
+    <div class="card-header">
+      <div class="card-title">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+        </svg>
+        Ranking Hybrid SAW + ML
+      </div>
+      <button class="btn btn-primary" onclick="loadHybrid()">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+        </svg>
+        Hitung Hybrid
+      </button>
+    </div>
+    <div class="card-body">
+
+      <!-- Info rumus hybrid -->
+      <div style="background:var(--blue-50); border-left:4px solid var(--blue-500); padding:16px 20px; border-radius:10px; margin-bottom:24px;">
+        <div style="font-size:12px; font-weight:700; color:var(--blue-600); margin-bottom:6px; letter-spacing:0.5px; text-transform:uppercase;">
+          Rumus Skor Hybrid
+        </div>
+        <div style="font-size:17px; font-weight:800; color:var(--navy-900); margin-bottom:6px;">
+          Skor Hybrid = (70% × Vi SAW) + (30% × Probabilitas ML)
+        </div>
+        <div style="font-size:12px; color:var(--gray-6);">
+          SAW = rule-based (bobot kriteria manual) &nbsp;|&nbsp;
+          ML = data-driven (Random Forest Classifier)
+        </div>
+      </div>
+
+      <!-- Kartu statistik hybrid -->
+      <div style="display:grid; grid-template-columns:repeat(4,1fr);
+      gap:16px; margin-bottom:24px;">
+
+        <div class="stat-card" style="flex-direction:column; align-items:flex-start;">
+          <div class="stat-label">Total Siswa</div>
+          <div class="stat-value" id="h-total" style="color:var(--blue-700);">-</div>
+          <div class="stat-sub">Data dievaluasi</div>
+        </div>
+
+        <div class="stat-card" style="flex-direction:column; align-items:flex-start;">
+          <div class="stat-label">Layak (Hybrid)</div>
+          <div class="stat-value" id="h-layak" style="color:var(--green-500);">-</div>
+          <div class="stat-sub">Rank hybrid 1-10</div>
+        </div>
+
+        <div class="stat-card" style="flex-direction:column; align-items:flex-start;">
+          <div class="stat-label">Konsistensi SAW vs Hybrid</div>
+          <div class="stat-value" id="h-konsistensi" style="color:var(--blue-700);">-</div>
+          <div class="stat-sub">Kemiripan ranking</div>
+        </div>
+
+        <div class="stat-card" style="flex-direction:column; align-items:flex-start;">
+          <div class="stat-label">Kontribusi ML</div>
+          <div class="stat-value" style="color:var(--orange-500);">30%</div>
+          <div class="stat-sub">Random Forest</div>
+        </div>
+
+      </div>
+
+      <!-- Tabel ranking hybrid -->
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Rank Hybrid</th>
+              <th>Nama Siswa</th>
+              <th>Kelas</th>
+              <th>Vi SAW</th>
+              <th>Rank SAW</th>
+              <th>Prediksi ML</th>
+              <th>Proba ML</th>
+              <th>Skor Hybrid</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-hybrid">
+            <tr>
+              <td colspan="9">
+                <div class="empty-state">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                  </svg>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</div>
 
 
-<!-- ================================================================
-     MODAL: TAMBAH / EDIT SISWA
-================================================================ -->
+<!-- ==== MODAL: TAMBAH / EDIT SISWA ==== -->
 <div class="modal-overlay" id="modal-siswa">
   <div class="modal">
     <div class="modal-header">
@@ -1648,7 +1683,6 @@ include __DIR__ . '/koneksi.php';
       </button>
     </div>
     <div class="modal-body">
-      <!-- ID tersembunyi — diisi saat mode Edit -->
       <input type="hidden" id="form-id-siswa">
 
       <div class="form-grid">
@@ -1673,7 +1707,7 @@ include __DIR__ . '/koneksi.php';
           </select>
         </div>
 
-        <!-- Input C1, C2, C3 (field angka) -->
+        <!-- Input C1, C2, C3 -->
         <?php
         $fieldNumerik = [
           ['id' => 'form-c1', 'label' => 'C1 - Nilai Rata-Rata Rapor', 'step' => '0.01', 'min' => '0',  'max' => '100', 'placeholder' => 'Contoh: 88.5', 'hint' => 'Range: 0 - 100'],
@@ -1757,10 +1791,7 @@ include __DIR__ . '/koneksi.php';
 
 <script>
 
-// ================================================================
 // VARIABEL GLOBAL
-// ================================================================
-
 let semuaDataSiswa  = [];  // Cache data siswa dari server
 let semuaDataHasil  = [];  // Cache data hasil ranking
 let dataKriteria    = [];  // Cache data kriteria & bobot
@@ -1773,7 +1804,8 @@ const namaTiapHalaman = {
   'kriteria'     : 'Kriteria & Bobot',
   'perhitungan'  : 'Proses Perhitungan SAW',
   'hasil'        : 'Hasil Ranking',
-  'evaluasi' : 'Evaluasi SPK',
+  'evaluasi'     : 'Evaluasi SPK',
+  'hybrid'       : 'Ranking Hybrid SAW + ML',
 };
 
 // Nama field database yang sesuai dengan urutan kriteria C1-C5
@@ -1797,11 +1829,7 @@ const labelKolom = [
 // Shortcut: ambil elemen HTML berdasarkan id
 const elId = id => document.getElementById(id);
 
-
-// ================================================================
 // NAVIGASI HALAMAN
-// ================================================================
-
 function showPage(idHalaman, navYangDiklik) {
   // Sembunyikan semua halaman
   document.querySelectorAll('.page').forEach(halaman => halaman.classList.remove('active'));
@@ -1831,11 +1859,7 @@ function showPage(idHalaman, navYangDiklik) {
   if (idHalaman === 'hasil')      loadHasil();
 }
 
-
-// ================================================================
 // HELPER: REQUEST KE SERVER (hitung_saw.php)
-// ================================================================
-
 async function kirimKeServer(action, body = null) {
   const url = `hitung_saw.php?action=${action}`;
 
@@ -1859,10 +1883,7 @@ async function kirimKeServer(action, body = null) {
 const api = kirimKeServer;
 
 
-// ================================================================
 // HELPER: UI (Loading, Toast, Modal)
-// ================================================================
-
 function tampilkanLoading(pesan = 'Memproses...') {
   elId('loading-text').textContent = pesan;
   elId('loading').classList.add('show');
@@ -1883,17 +1904,17 @@ function tutupModal(idModal) {
   elId(idModal).classList.remove('open');
 }
 
-/** Tunggu beberapa milidetik (untuk animasi) */
+/* Tunggu beberapa milidetik (untuk animasi) */
 function tunggu(ms) {
   return new Promise(selesai => setTimeout(selesai, ms));
 }
 
-/** Ambil inisial nama: "Budi Santoso" → "BS" */
+/* Ambil inisial nama: "Budi Santoso" → "BS" */
 function ambilInisial(namaLengkap) {
   return namaLengkap.split(' ').slice(0, 2).map(kata => kata[0]).join('').toUpperCase();
 }
 
-/** Tentukan kelas CSS medali berdasarkan nomor ranking */
+/* Tentukan kelas CSS medali berdasarkan nomor ranking */
 function kelasmedal(rank) {
   if (rank === 1) return 'medal-1';
   if (rank === 2) return 'medal-2';
@@ -1901,7 +1922,7 @@ function kelasmedal(rank) {
   return 'medal-n';
 }
 
-/** Buat HTML bar visual untuk nilai Vi */
+/* Buat HTML bar visual untuk nilai Vi */
 function buatViBar(nilaiVi) {
   const persen = (nilaiVi * 100).toFixed(1);
   return `
@@ -1913,7 +1934,7 @@ function buatViBar(nilaiVi) {
     </div>`;
 }
 
-/** Buat HTML badge status berdasarkan ranking */
+/* Buat HTML badge status berdasarkan ranking */
 function buatBadgeStatus(rank) {
   if (rank <= 10) return '<span class="badge badge-layak">LAYAK</span>';
   if (rank <= 20) return '<span class="badge badge-menunggu">MENUNGGU</span>';
@@ -1929,15 +1950,7 @@ document.querySelectorAll('.modal-overlay').forEach(overlay => {
   });
 });
 
-
-// ================================================================
 // DASHBOARD
-// ================================================================
-
-/**
- * Load semua data untuk halaman dashboard:
- * statistik, kriteria, dan podium top 3.
- */
 async function loadDashboard() {
   try {
     // Ambil 3 data sekaligus secara paralel
@@ -1971,7 +1984,7 @@ async function loadDashboard() {
   }
 }
 
-/** Render ringkasan bobot kriteria di sidebar dashboard */
+/* Render ringkasan bobot kriteria di sidebar dashboard */
 function tampilkanRingkasanKriteria(listKriteria) {
   elId('kriteria-summary').innerHTML = listKriteria.map(k => `
     <div style="display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid var(--gray-1);">
@@ -1990,7 +2003,7 @@ function tampilkanRingkasanKriteria(listKriteria) {
   `).join('');
 }
 
-/** Render podium 3 besar di dashboard */
+/* Render podium 3 besar di dashboard */
 function tampilkanPodium(tiga) {
   // Urutan tampil: Silver (kiri), Gold (tengah), Bronze (kanan)
   const urutanPodium = [];
@@ -2011,12 +2024,8 @@ function tampilkanPodium(tiga) {
     </div>`;
 }
 
-
-// ================================================================
 // DATA SISWA
-// ================================================================
-
-/** Ambil semua data siswa dari server dan tampilkan di tabel */
+/* Ambil semua data siswa dari server dan tampilkan di tabel */
 async function loadSiswa() {
   const res = await api('get_semua_siswa');
   if (!res.success) return;
@@ -2024,7 +2033,7 @@ async function loadSiswa() {
   tampilkanTabelSiswa(semuaDataSiswa);
 }
 
-/** Filter tabel siswa berdasarkan teks pencarian */
+/* Filter tabel siswa berdasarkan teks pencarian */
 function filterSiswa(kataPencarian) {
   const q = kataPencarian.toLowerCase();
   const hasilFilter = semuaDataSiswa.filter(s =>
@@ -2033,7 +2042,7 @@ function filterSiswa(kataPencarian) {
   tampilkanTabelSiswa(hasilFilter);
 }
 
-/** Render baris-baris tabel data siswa */
+/* Render baris-baris tabel data siswa */
 function tampilkanTabelSiswa(dataSiswa) {
   if (!dataSiswa.length) {
     elId('tbody-siswa').innerHTML = `
@@ -2068,7 +2077,7 @@ function tampilkanTabelSiswa(dataSiswa) {
   `).join('');
 }
 
-/** Buka modal Tambah Siswa (form kosong) */
+/* Buka modal Tambah Siswa (form kosong) */
 function openModalTambah() {
   // Kosongkan semua field form
   ['form-id-siswa', 'form-nama', 'form-kelas', 'form-c1', 'form-c2', 'form-c3', 'form-c4', 'form-c5']
@@ -2078,7 +2087,7 @@ function openModalTambah() {
   elId('modal-siswa').classList.add('open');
 }
 
-/** Buka modal Edit Siswa (isi form dengan data yang ada) */
+/* Buka modal Edit Siswa (isi form dengan data yang ada) */
 async function openModalEdit(idSiswa) {
   const res = await api('get_siswa_byid&id=' + idSiswa);
   if (!res.success) {
@@ -2100,7 +2109,7 @@ async function openModalEdit(idSiswa) {
   elId('modal-siswa').classList.add('open');
 }
 
-/** Submit form (Tambah atau Edit tergantung ada tidaknya ID) */
+/* Submit form (Tambah atau Edit tergantung ada tidaknya ID) */
 async function submitSiswa() {
   const idSiswa = elId('form-id-siswa').value;
   const nama    = elId('form-nama').value.trim();
@@ -2141,7 +2150,7 @@ async function submitSiswa() {
   }
 }
 
-/** Hapus siswa setelah konfirmasi */
+/* Hapus siswa setelah konfirmasi */
 async function hapusSiswa(idSiswa, namaSiswa) {
   if (!confirm(`Hapus data siswa "${namaSiswa}"?`)) return;
 
@@ -2158,11 +2167,8 @@ async function hapusSiswa(idSiswa, namaSiswa) {
 }
 
 
-// ================================================================
 // KRITERIA & BOBOT
-// ================================================================
-
-/** Ambil data kriteria dari server dan tampilkan di form */
+/* Ambil data kriteria dari server dan tampilkan di form */
 async function loadKriteria() {
   const res = await api('get_kriteria');
   if (!res.success) return;
@@ -2171,7 +2177,7 @@ async function loadKriteria() {
   tampilkanKeteranganKriteria(dataKriteria);
 }
 
-/** Render input bobot untuk tiap kriteria */
+/* Render input bobot untuk tiap kriteria */
 function tampilkanFormBobot(listKriteria) {
   elId('bobot-list').innerHTML = listKriteria.map(k => `
     <div class="bobot-row">
@@ -2200,7 +2206,7 @@ function tampilkanFormBobot(listKriteria) {
   updateTotalBobot();
 }
 
-/** Hitung ulang total bobot dan update tampilan persentase */
+/* Hitung ulang total bobot dan update tampilan persentase */
 function updateTotalBobot() {
   let totalBobot = 0;
 
@@ -2220,7 +2226,7 @@ function updateTotalBobot() {
   elTotal.className = 'total-value ' + (sudahValid ? 'total-valid' : 'total-invalid');
 }
 
-/** Kirim bobot yang sudah diubah ke server */
+/* Kirim bobot yang sudah diubah ke server */
 async function simpanBobot() {
   const daftarBobot = dataKriteria.map(k => ({
     id    : k.id_kriteria,
@@ -2246,7 +2252,7 @@ async function simpanBobot() {
   }
 }
 
-/** Tampilkan keterangan/deskripsi tiap kriteria */
+/* Tampilkan keterangan/deskripsi tiap kriteria */
 function tampilkanKeteranganKriteria(listKriteria) {
   elId('keterangan-kriteria').innerHTML = listKriteria.map(k => `
     <div style="display:flex; gap:10px; margin-bottom:14px; align-items:flex-start;">
@@ -2261,18 +2267,7 @@ function tampilkanKeteranganKriteria(listKriteria) {
   `).join('');
 }
 
-
-// ================================================================
 // PROSES SAW
-// ================================================================
-
-/**
- * Jalankan perhitungan SAW:
- * 1. Reset step indicator
- * 2. Kirim request ke server (hitung_saw.php)
- * 3. Animasikan step indicator satu per satu
- * 4. Tampilkan tabel hasil (matriks, normalisasi, nilai Vi)
- */
 async function hitungSAW() {
   tampilkanLoading('Menjalankan algoritma SAW...');
 
@@ -2315,7 +2310,7 @@ async function hitungSAW() {
   tampilkanToast('Perhitungan SAW berhasil!', 'success');
 }
 
-/** Render tabel matriks keputusan (Langkah 1 & 2) */
+/* Render tabel matriks keputusan (Langkah 1 & 2) */
 function renderTabelMatriks(data) {
   const tabel = elId('tbl-matriks');
 
@@ -2354,7 +2349,7 @@ function renderTabelMatriks(data) {
   elId('card-matriks').style.display = 'block';
 }
 
-/** Render tabel matriks normalisasi (Langkah 3) */
+/* Render tabel matriks normalisasi (Langkah 3) */
 function renderTabelNormalisasi(data) {
   const tabel = elId('tbl-norm');
 
@@ -2382,7 +2377,7 @@ function renderTabelNormalisasi(data) {
   elId('card-norm').style.display = 'block';
 }
 
-/** Render tabel nilai Vi dan ranking akhir (Langkah 4, 5, 6) */
+/* Render tabel nilai Vi dan ranking akhir */
 function renderTabelNilaiVi(data) {
   elId('tbl-vi').querySelector('thead').innerHTML = `
     <tr>
@@ -2414,12 +2409,8 @@ function renderTabelNilaiVi(data) {
   elId('card-vi').style.display = 'block';
 }
 
-
-// ================================================================
 // HASIL RANKING
-// ================================================================
-
-/** Ambil dan tampilkan data hasil ranking dari database */
+/* Ambil dan tampilkan data hasil ranking dari database */
 async function loadHasil() {
   const res = await api('get_hasil');
   if (!res.success) return;
@@ -2427,13 +2418,13 @@ async function loadHasil() {
   tampilkanTabelHasil(semuaDataHasil);
 }
 
-/** Filter tabel hasil berdasarkan nama siswa */
+/* Filter tabel hasil berdasarkan nama siswa */
 function filterHasil(kataPencarian) {
   const q = kataPencarian.toLowerCase();
   tampilkanTabelHasil(semuaDataHasil.filter(h => h.nama.toLowerCase().includes(q)));
 }
 
-/** Render baris-baris tabel hasil ranking */
+/* Render baris-baris tabel hasil ranking */
 function tampilkanTabelHasil(dataHasil) {
   if (!dataHasil.length) {
     elId('tbody-hasil').innerHTML = `
@@ -2465,12 +2456,7 @@ function tampilkanTabelHasil(dataHasil) {
   `).join('');
 }
 
-
-// ================================================================
 // CETAK LAPORAN
-// ================================================================
-
-/** Buka jendela cetak laporan ranking dalam format printer-friendly */
 function cetakHasil() {
   if (!semuaDataHasil.length) {
     tampilkanToast('Belum ada data untuk dicetak.', 'error');
@@ -2543,6 +2529,120 @@ function cetakHasil() {
 
   jendela.document.close();
   jendela.print();
+}
+
+// HYBRID SAW + ML
+async function loadHybrid() {
+  tampilkanLoading('Menghitung Hybrid SAW + ML...');
+
+  try {
+    const res = await fetch('integrasi.php').then(r => r.json());
+    sembunyikanLoading();
+
+    if (!res.success) {
+      tampilkanToast(res.message || 'Gagal! Cek apakah SAW sudah dihitung & API ML berjalan.', 'error');
+      return;
+    }
+
+    // Isi kartu statistik
+    elId('h-total').textContent       = res.total_siswa;
+    elId('h-konsistensi').textContent = res.konsistensi_rank;
+
+    const layakCount = res.ranking.filter(r => r.status_hybrid === 'LAYAK').length;
+    elId('h-layak').textContent = layakCount;
+
+    // Render tabel
+    elId('tbody-hybrid').innerHTML = res.ranking.map(row => {
+
+      // Warna baris berdasarkan rank hybrid
+      const bgRow = row.rank_hybrid <= 10
+        ? 'background:#FFFBEB;'
+        : row.rank_hybrid <= 20
+        ? 'background:#F0FDF4;'
+        : '';
+
+      // Badge status hybrid
+      const badgeHybrid = row.status_hybrid === 'LAYAK'
+        ? '<span class="badge badge-layak">LAYAK</span>'
+        : row.status_hybrid === 'MENUNGGU_REVIEW'
+        ? '<span class="badge badge-menunggu">MENUNGGU</span>'
+        : '<span class="badge badge-tidak">TIDAK LAYAK</span>';
+
+      // Badge prediksi ML
+      const badgeML = row.prediksi_ml === 'LAYAK'
+        ? '<span class="badge badge-layak">✓ LAYAK</span>'
+        : '<span class="badge badge-tidak">✗ TIDAK</span>';
+
+      // Progress bar probabilitas ML
+      const probaWarna = row.proba_ml >= 0.5
+        ? 'var(--green-500)'
+        : 'var(--red-500)';
+
+      const probaBar = `
+        <div style="display:flex; align-items:center; gap:8px; min-width:110px;">
+          <div style="flex:1; height:6px; background:var(--gray-1);
+          border-radius:99px; overflow:hidden;">
+            <div style="height:100%; width:${(row.proba_ml * 100).toFixed(0)}%;
+            background:${probaWarna}; border-radius:99px; transition:width 0.4s;">
+            </div>
+          </div>
+          <span style="font-size:11px; font-weight:700; min-width:32px;
+          color:${probaWarna};">
+            ${(row.proba_ml * 100).toFixed(0)}%
+          </span>
+        </div>`;
+
+      // Indikator perubahan rank (naik/turun/tetap)
+      const selisih   = row.rank_saw - row.rank_hybrid;
+      const rankIcon  = selisih > 0
+        ? `<span style="color:var(--green-500); font-size:10px; font-weight:700;
+           margin-left:4px;">▲${selisih}</span>`
+        : selisih < 0
+        ? `<span style="color:var(--red-500); font-size:10px; font-weight:700;
+           margin-left:4px;">▼${Math.abs(selisih)}</span>`
+        : `<span style="color:var(--gray-4); font-size:10px;
+           margin-left:4px;">━</span>`;
+
+      // Medali rank hybrid
+      const medalKelas = row.rank_hybrid === 1 ? 'medal-1'
+                       : row.rank_hybrid === 2 ? 'medal-2'
+                       : row.rank_hybrid === 3 ? 'medal-3'
+                       : 'medal-n';
+
+      return `
+        <tr style="${bgRow}">
+          <td>
+            <span class="medal ${medalKelas}">${row.rank_hybrid}</span>
+          </td>
+          <td><strong>${row.nama}</strong></td>
+          <td>
+            <span class="badge" style="background:var(--blue-50);
+            color:var(--blue-700);">${row.kelas}</span>
+          </td>
+          <td>
+            <strong style="color:var(--blue-700);">${row.vi_saw}</strong>
+          </td>
+          <td>
+            <span style="font-weight:600;">${row.rank_saw}</span>
+            ${rankIcon}
+          </td>
+          <td>${badgeML}</td>
+          <td>${probaBar}</td>
+          <td>
+            <strong style="font-size:14px; color:var(--navy-900);">
+              ${row.skor_hybrid}
+            </strong>
+          </td>
+          <td>${badgeHybrid}</td>
+        </tr>`;
+    }).join('');
+
+    tampilkanToast('Ranking Hybrid berhasil dihitung! Konsistensi: ' + res.konsistensi_rank, 'success');
+
+  } catch (err) {
+    sembunyikanLoading();
+    tampilkanToast('Error: ' + err.message, 'error');
+  }
 }
 
 document.addEventListener('DOMContentLoaded', loadDashboard);
